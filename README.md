@@ -20,7 +20,7 @@ exec@localhost:~$ whoami
 Name:       Exec
 Focus:      DevOps & Infrastructure
 Languages:  Go, Python, Bash
-OS:         Linux
+OS:         Linux, Windows
 Interests:  Automation, Networking, CI/CD
 Status:     Automating everything
 
